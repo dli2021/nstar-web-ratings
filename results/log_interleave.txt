@@ -1,0 +1,56 @@
+[forward] All_Beauty                 items= 2044 rho=0.0320 c=0.125 naive=0.945/0.926 nstar=0.958/0.945 additive=0.957/0.941 conformal_n=0.948/0.928 unif_med=0.959/0.933 unif_mean=0.960/0.937 spread_u=1.24 spread_a=1.28
+[forward] Health_and_Personal_Care   items= 1358 rho=0.0392 c=0.081 naive=0.951/0.944 nstar=0.962/0.962 additive=0.954/0.950 conformal_n=0.957/0.944 unif_med=0.961/0.950 unif_mean=0.962/0.953 spread_u=1.34 spread_a=1.28
+[forward] Appliances                 items= 7704 rho=0.0152 c=0.066 naive=0.944/0.937 nstar=0.952/0.954 additive=0.952/0.952 conformal_n=0.945/0.937 unif_med=0.949/0.941 unif_mean=0.949/0.941 spread_u=1.12 spread_a=1.13
+[forward] Musical_Instruments        items= 8982 rho=0.0160 c=0.079 naive=0.949/0.935 nstar=0.956/0.952 additive=0.959/0.955 conformal_n=0.952/0.939 unif_med=0.955/0.940 unif_mean=0.955/0.940 spread_u=1.11 spread_a=1.17
+[forward] Software                   items= 2994 rho=0.0233 c=0.110 naive=0.931/0.891 nstar=0.950/0.953 additive=0.956/0.957 conformal_n=0.950/0.913 unif_med=0.938/0.901 unif_mean=0.941/0.904 spread_u=1.43 spread_a=1.35
+[forward] Video_Games                items=10007 rho=0.0229 c=0.120 naive=0.932/0.908 nstar=0.949/0.954 additive=0.954/0.958 conformal_n=0.945/0.922 unif_med=0.943/0.921 unif_mean=0.943/0.921 spread_u=1.28 spread_a=1.33
+[forward] Yelp                       items=12071 rho=0.0229 c=0.107 naive=0.939/0.929 nstar=0.948/0.947 additive=0.953/0.955 conformal_n=0.946/0.935 unif_med=0.946/0.935 unif_mean=0.945/0.934 spread_u=1.11 spread_a=1.21
+
+[forward] POOLED 45,160 items
+  naive        cov=0.941 flagged=0.925 meanW=1.460 IS=1.798 DCE=0.011 worst=0.906
+  nstar        cov=0.951 flagged=0.952 meanW=1.507 IS=1.787 DCE=0.003 worst=0.946
+  additive     cov=0.955 flagged=0.954 meanW=1.523 IS=1.799 DCE=0.005 worst=0.949
+  conformal_n  cov=0.948 flagged=0.932 meanW=1.503 IS=1.793 DCE=0.007 worst=0.917
+  unif_med     cov=0.948 flagged=0.932 meanW=1.505 IS=1.794 DCE=0.008 worst=0.916
+  unif_mean    cov=0.948 flagged=0.933 meanW=1.507 IS=1.794 DCE=0.007 worst=0.917
+     disc  pred  naive  nstar  additive  conformal_n  unif_med  unif_mean     k
+dec                                                                            
+0   0.013 0.949  0.956  0.958     0.960        0.960     0.962      0.962  4520
+1   0.021 0.948  0.947  0.950     0.954        0.955     0.957      0.957  4513
+2   0.027 0.947  0.950  0.952     0.957        0.955     0.955      0.955  4540
+3   0.034 0.946  0.941  0.946     0.949        0.947     0.948      0.948  4491
+4   0.043 0.945  0.943  0.949     0.952        0.950     0.950      0.950  4516
+5   0.054 0.944  0.947  0.952     0.954        0.953     0.955      0.955  4516
+6   0.070 0.942  0.942  0.950     0.956        0.950     0.950      0.950  4516
+7   0.093 0.939  0.944  0.954     0.957        0.950     0.951      0.951  4516
+8   0.136 0.932  0.930  0.949     0.953        0.940     0.940      0.940  4516
+9   0.306 0.891  0.906  0.954     0.954        0.917     0.916      0.917  4516
+  closed-form naive coverage vs observed across deciles: r=0.952 MAE=0.004
+[reverse] All_Beauty                 items= 2190 rho=0.0298 c=0.138 naive=0.948/0.931 nstar=0.958/0.954 additive=0.963/0.960 conformal_n=0.952/0.936 unif_med=0.958/0.942 unif_mean=0.958/0.942 spread_u=1.21 spread_a=1.35
+[reverse] Health_and_Personal_Care   items= 1548 rho=0.0358 c=0.066 naive=0.940/0.889 nstar=0.962/0.948 additive=0.949/0.904 conformal_n=0.941/0.889 unif_med=0.955/0.912 unif_mean=0.957/0.915 spread_u=1.27 spread_a=1.23
+[reverse] Appliances                 items= 5200 rho=0.0222 c=0.096 naive=0.948/0.948 nstar=0.957/0.968 additive=0.965/0.976 conformal_n=0.954/0.954 unif_med=0.955/0.955 unif_mean=0.955/0.955 spread_u=1.21 spread_a=1.49
+[reverse] Musical_Instruments        items= 8630 rho=0.0310 c=0.102 naive=0.947/0.938 nstar=0.956/0.960 additive=0.964/0.966 conformal_n=0.948/0.939 unif_med=0.954/0.944 unif_mean=0.954/0.944 spread_u=1.18 spread_a=1.40
+[reverse] Software                   items= 5392 rho=0.0190 c=0.121 naive=0.930/0.881 nstar=0.952/0.953 additive=0.960/0.962 conformal_n=0.952/0.908 unif_med=0.938/0.891 unif_mean=0.940/0.892 spread_u=1.56 spread_a=1.74
+[reverse] Video_Games                items= 8987 rho=0.0270 c=0.135 naive=0.937/0.908 nstar=0.957/0.967 additive=0.965/0.970 conformal_n=0.954/0.932 unif_med=0.951/0.928 unif_mean=0.951/0.929 spread_u=1.43 spread_a=1.61
+[reverse] Yelp                       items=30818 rho=0.0133 c=0.140 naive=0.943/0.935 nstar=0.947/0.945 additive=0.965/0.977 conformal_n=0.954/0.946 unif_med=0.946/0.940 unif_mean=0.946/0.940 spread_u=1.07 spread_a=1.59
+
+[reverse] POOLED 62,765 items
+  naive        cov=0.942 flagged=0.927 meanW=1.371 IS=1.676 DCE=0.008 worst=0.910
+  nstar        cov=0.952 flagged=0.953 meanW=1.407 IS=1.669 DCE=0.003 worst=0.946
+  additive     cov=0.964 flagged=0.971 meanW=1.481 IS=1.697 DCE=0.014 worst=0.956
+  conformal_n  cov=0.952 flagged=0.939 meanW=1.430 IS=1.674 DCE=0.007 worst=0.925
+  unif_med     cov=0.949 flagged=0.935 meanW=1.406 IS=1.674 DCE=0.005 worst=0.923
+  unif_mean    cov=0.949 flagged=0.935 meanW=1.407 IS=1.674 DCE=0.005 worst=0.924
+     disc  pred  naive  nstar  additive  conformal_n  unif_med  unif_mean     k
+dec                                                                            
+0   0.007 0.949  0.946  0.947     0.956        0.957     0.950      0.949  6283
+1   0.012 0.949  0.948  0.949     0.961        0.958     0.951      0.951  6290
+2   0.017 0.948  0.948  0.950     0.961        0.959     0.953      0.953  6274
+3   0.023 0.947  0.948  0.950     0.964        0.957     0.953      0.953  6259
+4   0.031 0.946  0.950  0.952     0.966        0.957     0.955      0.955  6277
+5   0.041 0.945  0.941  0.946     0.964        0.952     0.950      0.950  6276
+6   0.056 0.943  0.947  0.953     0.965        0.955     0.953      0.953  6277
+7   0.079 0.940  0.940  0.950     0.966        0.950     0.948      0.948  6276
+8   0.125 0.934  0.945  0.959     0.972        0.954     0.952      0.952  6277
+9   0.321 0.884  0.910  0.960     0.965        0.925     0.923      0.924  6276
+  closed-form naive coverage vs observed across deciles: r=0.962 MAE=0.005

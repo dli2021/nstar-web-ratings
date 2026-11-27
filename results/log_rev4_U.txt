@@ -1,0 +1,8 @@
+
+### U. drift-free interleaved test with rho scaled by 0.5, 1 and 2
+  [forward] rho x 0.5: N* coverage 0.947; by decile min 0.938 max 0.957 top 0.938; mean |coverage - 0.95| over deciles 0.0049
+  [forward] rho x 1.0: N* coverage 0.951; by decile min 0.945 max 0.958 top 0.954; mean |coverage - 0.95| over deciles 0.0028
+  [forward] rho x 2.0: N* coverage 0.958; by decile min 0.948 max 0.973 top 0.973; mean |coverage - 0.95| over deciles 0.0088
+  [reverse] rho x 0.5: N* coverage 0.948; by decile min 0.942 max 0.952 top 0.942; mean |coverage - 0.95| over deciles 0.0028
+  [reverse] rho x 1.0: N* coverage 0.952; by decile min 0.946 max 0.960 top 0.960; mean |coverage - 0.95| over deciles 0.0033
+  [reverse] rho x 2.0: N* coverage 0.957; by decile min 0.947 max 0.976 top 0.976; mean |coverage - 0.95| over deciles 0.0077

@@ -1,0 +1,10 @@
+
+### P. Proposition 4 spread of V/B on every item a platform can score at T (>= 20 past ratings and a volume
+  forecast; no condition on future ratings), against the gains measured on the evaluation set
+  spread on eligible items: 2.69 to 5.70 (on the evaluation set: 3.81 to 18.37); eligible items 1,336 to 45,113
+  over 28 population-years: Spearman(spread on eligible items, gain_flag) = 0.60
+  over 28 population-years: Spearman(spread on eligible items, gain_dce) = 0.62
+  2018: gain_flag 0.86 (exact p=0.024); gain_dce 0.93 (exact p=0.007); spread 2.96 to 5.47
+  2019: gain_flag 0.54 (exact p=0.236); gain_dce 0.79 (exact p=0.048); spread 2.69 to 5.53
+  2020: gain_flag 0.57 (exact p=0.200); gain_dce 0.68 (exact p=0.110); spread 2.91 to 5.47
+  2021: gain_flag 0.64 (exact p=0.139); gain_dce 0.57 (exact p=0.200); spread 2.73 to 5.70

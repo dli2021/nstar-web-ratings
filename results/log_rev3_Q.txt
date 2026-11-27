@@ -1,0 +1,16 @@
+
+### Q. interleaved test: variance calibration and the discount gradient within volume terciles
+[forward] mean d^2/V by discount decile: 1.03 1.05 1.01 1.03 1.04 1.02 1.01 1.00 1.00 0.94 | N* coverage by decile min 0.946 max 0.958 top 0.954
+  naive coverage by volume tercile (rows) and discount tercile within it (columns):
+dq      0      1      2
+nq                     
+0   0.953  0.944  0.944
+1   0.949  0.947  0.933
+2   0.944  0.938  0.913
+[reverse] mean d^2/V by discount decile: 1.05 1.02 1.04 1.03 1.02 1.05 1.01 1.01 0.94 0.90 | N* coverage by decile min 0.946 max 0.960 top 0.960
+  naive coverage by volume tercile (rows) and discount tercile within it (columns):
+dq      0      1      2
+nq                     
+0   0.953  0.950  0.945
+1   0.946  0.944  0.940
+2   0.946  0.938  0.918

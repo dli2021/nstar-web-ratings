@@ -1,0 +1,15 @@
+Digital_Music              rev=   130,434 items= 70,511 qual=    74 rho=0.0218 [-0.0174,0.1117] mint= 45.9 m_med=35 disc_med=0.040 q90=0.114 lag1=-0.030 full-window rho=0.0475 (0s)
+Health_and_Personal_Care   rev=   494,121 items= 60,274 qual= 1,409 rho=0.0441 [0.0373,0.0542] mint= 22.7 m_med=31 disc_med=0.145 q90=0.384 lag1=+0.010 full-window rho=0.0638 (1s)
+Appliances                 rev= 2,128,605 items= 94,319 qual= 6,852 rho=0.0269 [0.0242,0.0300] mint= 37.1 m_med=41 disc_med=0.075 q90=0.246 lag1=+0.027 full-window rho=0.0488 (2s)
+Musical_Instruments        rev= 3,017,439 items=213,571 qual=10,053 rho=0.0340 [0.0303,0.0363] mint= 29.4 m_med=46 disc_med=0.068 q90=0.234 lag1=+0.005 full-window rho=0.0511 (3s)
+Software                   rev= 4,880,181 items= 89,246 qual= 8,007 rho=0.0273 [0.0254,0.0294] mint= 36.6 m_med=40 disc_med=0.149 q90=0.614 lag1=+0.040 full-window rho=0.0483 (2s)
+All_Beauty                 rev=   701,528 items=112,565 qual= 1,899 rho=0.0357 [0.0305,0.0436] mint= 28.0 m_med=30 disc_med=0.122 q90=0.321 lag1=+0.008 full-window rho=0.0554 (2s)
+Video_Games                rev= 4,624,615 items=137,249 qual=13,909 rho=0.0337 [0.0319,0.0357] mint= 29.7 m_med=40 disc_med=0.132 q90=0.428 lag1=+0.030 full-window rho=0.0561 (3s)
+Yelp                       rev= 6,990,280 items=150,346 qual=29,387 rho=0.0306 [0.0290,0.0322] mint= 32.7 m_med=55 disc_med=0.047 q90=0.159 lag1=+0.036 full-window rho=0.0570 (4s)
+
+band: 0.0218-0.0441 mint: 22.7-45.9
+
+Section 4 totals: Amazon reviews 15,976,923 in 7 categories; Yelp reviews 6,990,280; all reviews 22,967,203
+Qualifying: 71,590 items covering 17,130,431 reviews (Amazon 42,203 items / 12,060,473 reviews)
+widest CI: {'pop': 'Digital_Music', 'lo': -0.017406215193526694, 'hi': 0.1116917367641195}
+all CIs overlap the pooled median? False

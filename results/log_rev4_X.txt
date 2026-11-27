@@ -1,0 +1,12 @@
+
+### X. signed bursts: do busy months rate differently? (qualifying items, whole window)
+  slope of a month's deviation from its item-year mean on log volume (centred within item-year),
+  item-clustered SE; and the mean deviation of each item-year's busiest month
+  All_Beauty                 items  1,899  slope +0.0217 (SE 0.0071, z +3.1)  busiest-month deviation +0.0259 (SE 0.0071)
+  Digital_Music              items     74  slope -0.0183 (SE 0.0258, z -0.7)  busiest-month deviation +0.0499 (SE 0.0291)
+  Health_and_Personal_Care   items  1,409  slope +0.0291 (SE 0.0087, z +3.4)  busiest-month deviation +0.0153 (SE 0.0083)
+  Appliances                 items  6,852  slope +0.0160 (SE 0.0032, z +5.0)  busiest-month deviation +0.0231 (SE 0.0032)
+  Musical_Instruments        items 10,053  slope +0.0205 (SE 0.0026, z +7.9)  busiest-month deviation +0.0208 (SE 0.0024)
+  Software                   items  8,007  slope -0.0076 (SE 0.0029, z -2.6)  busiest-month deviation -0.0051 (SE 0.0035)
+  Video_Games                items 13,909  slope +0.0138 (SE 0.0022, z +6.1)  busiest-month deviation +0.0300 (SE 0.0023)
+  Yelp                       items 29,387  slope -0.0192 (SE 0.0016, z -12.2)  busiest-month deviation +0.0072 (SE 0.0015)

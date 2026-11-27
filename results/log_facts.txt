@@ -1,0 +1,24 @@
+### effective active months (m_eff = 1/sum w^2) versus nominal active months
+  All_Beauty     rho=0.0357 m_med=30 m_eff_med=19.3 ratio=0.66 N*_med=71 n_med=84 cap=m_eff/rho med=540
+  Video_Games    rho=0.0337 m_med=40 m_eff_med=24.1 ratio=0.63 N*_med=98 n_med=116 cap=m_eff/rho med=715
+    Figure 1 item: n=8089 months=114 m_eff=8.9 N*=257 cap=265
+  Software       rho=0.0273 m_med=40 m_eff_med=21.5 ratio=0.55 N*_med=103 n_med=131 cap=m_eff/rho med=786
+  Yelp           rho=0.0306 m_med=55 m_eff_med=42.4 ratio=0.75 N*_med=97 n_med=103 cap=m_eff/rho med=1385
+
+### evidence in a single month of k reviews at rho = 0.05 (one block)
+  k=   10  N*=  6.9
+  k=   20  N*= 10.3
+  k=   50  N*= 14.5
+  k=  100  N*= 16.8
+  k=  200  N*= 18.3
+  k= 1000  N*= 19.6
+  limit as k grows without bound: 20.0
+
+### median interval width in stars by rung, prospective protocol (Table 5)
+  All_Beauty                 L0=0.99  L1=1.05  L2=1.46  L3=1.84
+  Health_and_Personal_Care   L0=0.92  L1=1.00  L2=1.44  L3=1.80
+  Appliances                 L0=0.74  L1=0.77  L2=1.22  L3=1.33
+  Musical_Instruments        L0=0.75  L1=0.78  L2=0.99  L3=1.15
+  Software                   L0=0.66  L1=0.73  L2=1.35  L3=1.48
+  Video_Games                L0=0.76  L1=0.84  L2=1.43  L3=1.66
+  Yelp                       L0=0.72  L1=0.76  L2=1.38  L3=1.38

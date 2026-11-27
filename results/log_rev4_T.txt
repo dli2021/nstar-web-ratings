@@ -1,0 +1,5 @@
+### T. local-level state-space baseline
+  2018: LL (with rho): cover 0.936 flagged 0.939 IS 1.832 (items 15,318) | LL (rho = 0): cover 0.933 flagged 0.932 IS 1.838 (items 15,318)
+  2019: LL (with rho): cover 0.946 flagged 0.944 IS 1.795 (items 16,476) | LL (rho = 0): cover 0.941 flagged 0.936 IS 1.813 (items 16,476)
+  2020: LL (with rho): cover 0.924 flagged 0.921 IS 1.999 (items 13,569) | LL (rho = 0): cover 0.919 flagged 0.917 IS 2.008 (items 13,569)
+  2021: LL (with rho): cover 0.935 flagged 0.933 IS 2.005 (items 14,742) | LL (rho = 0): cover 0.940 flagged 0.938 IS 2.010 (items 14,742)

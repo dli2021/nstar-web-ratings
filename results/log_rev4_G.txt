@@ -1,0 +1,11 @@
+
+### G. evidence about the present with AR(1) month effects within a year (whole window, qualifying items)
+  All_Beauty                 r 0.15: median discount 0.122 -> 0.152; 90th pct 0.321 -> 0.375
+  Digital_Music              r 0.65: median discount 0.040 -> 0.120; 90th pct 0.114 -> 0.256
+  Health_and_Personal_Care   r 0.05: median discount 0.145 -> 0.155; 90th pct 0.384 -> 0.404
+  Appliances                 r 0.36: median discount 0.075 -> 0.132; 90th pct 0.246 -> 0.374
+  Musical_Instruments        r 0.18: median discount 0.068 -> 0.089; 90th pct 0.234 -> 0.288
+  Software                   r 0.41: median discount 0.149 -> 0.249; 90th pct 0.614 -> 0.718
+  Video_Games                r 0.47: median discount 0.132 -> 0.244; 90th pct 0.428 -> 0.602
+    Figure 1 item: N* 257 -> 195 with AR(1) months; its discount 0.968 exceeds that of 13,905 of 13,909 qualifying items
+  Yelp                       r 0.52: median discount 0.047 -> 0.114; 90th pct 0.159 -> 0.320

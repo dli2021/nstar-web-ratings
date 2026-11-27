@@ -1,0 +1,9 @@
+### G. median, mean and pooled rho (pre-T), and L3 coverage with each
+All_Beauty                 median=0.0320 L1=0.861 L3=0.967 | mean=0.0452 L1=0.872 L3=0.967 | pooled=0.0367 L1=0.869 L3=0.967
+Health_and_Personal_Care   median=0.0392 L1=0.793 L3=0.975 | mean=0.0526 L1=0.817 L3=0.975 | pooled=0.0349 L1=0.793 L3=0.975
+Appliances                 median=0.0152 L1=0.768 L3=0.926 | mean=0.0254 L1=0.780 L3=0.925 | pooled=0.0131 L1=0.766 L3=0.926
+Musical_Instruments        median=0.0160 L1=0.805 L3=0.932 | mean=0.0242 L1=0.811 L3=0.931 | pooled=0.0189 L1=0.807 L3=0.932
+Software                   median=0.0233 L1=0.726 L3=0.939 | mean=0.0352 L1=0.744 L3=0.939 | pooled=0.0374 L1=0.749 L3=0.939
+Video_Games                median=0.0229 L1=0.682 L3=0.929 | mean=0.0383 L1=0.711 L3=0.928 | pooled=0.0262 L1=0.691 L3=0.928
+Yelp                       median=0.0229 L1=0.727 L3=0.942 | mean=0.0278 L1=0.733 L3=0.942 | pooled=0.0539 L1=0.759 L3=0.943
+

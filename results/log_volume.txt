@@ -1,0 +1,36 @@
+### 2020: coverage by within-population quintile of past review count (L0 / L3)
+     n_med    L0    L3    IS
+nq                          
+0   35.000 0.791 0.931 2.526
+1   82.000 0.782 0.948 2.140
+2  166.500 0.736 0.941 2.092
+3  306.000 0.679 0.939 1.914
+4  761.000 0.556 0.924 2.080
+### 2020: coverage by within-population quintile of item age in months
+    age_med    L0    L3
+aq                     
+0     9.000 0.719 0.937
+1    24.000 0.722 0.943
+2    42.000 0.726 0.945
+3    65.000 0.714 0.944
+4   123.000 0.663 0.914
+### 2020: forecast MSE of next-year mean, all-history mean 0.1638 vs trailing-12-month mean 0.1626 (13,569 items)
+
+### 2019: coverage by within-population quintile of past review count (L0 / L3)
+     n_med    L0    L3    IS
+nq                          
+0   38.000 0.834 0.944 2.240
+1   91.000 0.829 0.949 2.012
+2  152.000 0.797 0.953 1.925
+3  251.000 0.741 0.949 1.840
+4  597.000 0.660 0.956 1.719
+### 2019: coverage by within-population quintile of item age in months
+    age_med    L0    L3
+aq                     
+0    11.000 0.778 0.943
+1    29.000 0.769 0.950
+2    56.000 0.789 0.953
+3    97.000 0.780 0.954
+4   135.000 0.746 0.951
+### 2019: forecast MSE of next-year mean, all-history mean 0.1404 vs trailing-12-month mean 0.1497 (16,476 items)
+

@@ -1,0 +1,8 @@
+
+### A. drift-free interleaved test with the mean and pooled estimators of rho
+  [forward] median: N* coverage 0.951; deciles 0.945 to 0.958, top 0.954
+  [forward] mean  : N* coverage 0.955; deciles 0.944 to 0.965, top 0.965
+  [forward] pooled: N* coverage 0.955; deciles 0.951 to 0.962, top 0.962
+  [reverse] median: N* coverage 0.952; deciles 0.946 to 0.960, top 0.960
+  [reverse] mean  : N* coverage 0.956; deciles 0.948 to 0.973, top 0.973
+  [reverse] pooled: N* coverage 0.956; deciles 0.950 to 0.970, top 0.970

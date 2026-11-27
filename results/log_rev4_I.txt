@@ -1,0 +1,38 @@
+
+### I. drift-free interleaved test with AR(1) month effects (r fitted on the estimation period)
+  [forward] All_Beauty                 median rho 0.0320 r 0.22
+  [forward] All_Beauty                 pooled rho 0.0367 r 0.19
+  [forward] Health_and_Personal_Care   median rho 0.0392 r 0.02
+  [forward] Health_and_Personal_Care   pooled rho 0.0349 r 0.03
+  [forward] Appliances                 median rho 0.0152 r 0.59
+  [forward] Appliances                 pooled rho 0.0131 r 0.65
+  [forward] Musical_Instruments        median rho 0.0160 r 0.40
+  [forward] Musical_Instruments        pooled rho 0.0189 r 0.34
+  [forward] Software                   median rho 0.0233 r 0.50
+  [forward] Software                   pooled rho 0.0374 r 0.33
+  [forward] Video_Games                median rho 0.0229 r 0.66
+  [forward] Video_Games                pooled rho 0.0262 r 0.61
+  [forward] Yelp                       median rho 0.0229 r 0.60
+  [forward] Yelp                       pooled rho 0.0539 r 0.31
+  [forward] median N*        coverage 0.951; deciles 0.945 to 0.958, top 0.954; IS 1.7869
+  [forward] median N* AR(1)  coverage 0.945; deciles 0.932 to 0.957, top 0.932; IS 1.7902
+  [forward] pooled N*        coverage 0.955; deciles 0.951 to 0.962, top 0.962; IS 1.7874
+  [forward] pooled N* AR(1)  coverage 0.949; deciles 0.943 to 0.955, top 0.943; IS 1.7875
+  [reverse] All_Beauty                 median rho 0.0298 r 0.13
+  [reverse] All_Beauty                 pooled rho 0.0462 r 0.09
+  [reverse] Health_and_Personal_Care   median rho 0.0358 r 0.11
+  [reverse] Health_and_Personal_Care   pooled rho 0.0464 r 0.09
+  [reverse] Appliances                 median rho 0.0222 r 0.43
+  [reverse] Appliances                 pooled rho 0.0263 r 0.38
+  [reverse] Musical_Instruments        median rho 0.0310 r 0.19
+  [reverse] Musical_Instruments        pooled rho 0.0418 r 0.13
+  [reverse] Software                   median rho 0.0190 r 0.36
+  [reverse] Software                   pooled rho 0.0243 r 0.29
+  [reverse] Video_Games                median rho 0.0270 r 0.44
+  [reverse] Video_Games                pooled rho 0.0294 r 0.41
+  [reverse] Yelp                       median rho 0.0133 r 0.93
+  [reverse] Yelp                       pooled rho 0.0380 r 0.54
+  [reverse] median N*        coverage 0.952; deciles 0.946 to 0.960, top 0.960; IS 1.6695
+  [reverse] median N* AR(1)  coverage 0.947; deciles 0.943 to 0.951, top 0.946; IS 1.6697
+  [reverse] pooled N*        coverage 0.956; deciles 0.950 to 0.970, top 0.970; IS 1.6705
+  [reverse] pooled N* AR(1)  coverage 0.951; deciles 0.947 to 0.954, top 0.954; IS 1.6684

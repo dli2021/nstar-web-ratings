@@ -1,0 +1,20 @@
+### J. conformalized quantile regression (gradient boosting), trained on calibration splits only
+  features dropped: ['rec', 'trend']
+  2020 All_Beauty                 CQR cov=0.979 flagged=0.988 IS=1.859 width=1.656 | L3 cov=0.967 IS=2.147
+  2020 Health_and_Personal_Care   CQR cov=0.963 flagged=0.951 IS=1.969 width=1.754 | L3 cov=0.975 IS=2.034
+  2020 Appliances                 CQR cov=0.944 flagged=0.944 IS=1.927 width=1.305 | L3 cov=0.926 IS=2.390
+  2020 Musical_Instruments        CQR cov=0.942 flagged=0.942 IS=1.536 width=1.155 | L3 cov=0.932 IS=1.822
+  2020 Software                   CQR cov=0.929 flagged=0.916 IS=2.294 width=1.447 | L3 cov=0.939 IS=2.578
+  2020 Video_Games                CQR cov=0.941 flagged=0.912 IS=1.985 width=1.455 | L3 cov=0.929 IS=2.467
+  2020 Yelp                       CQR cov=0.920 flagged=0.923 IS=1.781 width=1.294 | L3 cov=0.942 IS=1.941
+  2020 POOLED CQR cov=0.934 flagged=0.928 IS=1.854 width=1.334 IS clipped to [1,5]=1.848 worst decile=0.913 | L3 cov=0.937 IS=2.150
+
+  2019 All_Beauty                 CQR cov=0.957 flagged=0.984 IS=1.938 width=1.600 | L3 cov=0.965 IS=2.172
+  2019 Health_and_Personal_Care   CQR cov=0.951 flagged=0.913 IS=2.077 width=1.638 | L3 cov=0.967 IS=2.299
+  2019 Appliances                 CQR cov=0.958 flagged=0.939 IS=1.665 width=1.255 | L3 cov=0.952 IS=1.927
+  2019 Musical_Instruments        CQR cov=0.962 flagged=0.966 IS=1.422 width=1.151 | L3 cov=0.959 IS=1.608
+  2019 Software                   CQR cov=0.970 flagged=0.963 IS=1.840 width=1.519 | L3 cov=0.956 IS=2.065
+  2019 Video_Games                CQR cov=0.966 flagged=0.954 IS=1.774 width=1.479 | L3 cov=0.963 IS=2.115
+  2019 Yelp                       CQR cov=0.942 flagged=0.941 IS=1.760 width=1.385 | L3 cov=0.943 IS=1.957
+  2019 POOLED CQR cov=0.952 flagged=0.948 IS=1.724 width=1.374 IS clipped to [1,5]=1.716 worst decile=0.938 | L3 cov=0.950 IS=1.947
+

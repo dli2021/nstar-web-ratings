@@ -1,0 +1,5 @@
+
+### W. pooled L0, L1 and L3 coverage under the median, mean and pooled estimators of rho (T = 2020)
+  median : L0 0.709  L1 0.742  L3 0.937  (13,569 items)
+  mean   : L0 0.709  L1 0.755  L3 0.936  (13,569 items)
+  pooled : L0 0.709  L1 0.758  L3 0.937  (13,569 items)

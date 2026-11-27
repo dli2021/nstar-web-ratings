@@ -1,0 +1,4 @@
+
+### F. single-month example of Section 3.2: N* of one month of n reviews at rho = 0.03
+  n =    20: N* = 12.7
+  n =  1000: N* = 32.3

@@ -1,0 +1,21 @@
+### block length: rho, implied ceiling per block, and L3 coverage
+population       block     rho   1/rho  per month      L0      L3  L3 flag
+All_Beauty         1mo  0.0357    28.0       28.0   83.1%   96.7%    97.6%
+All_Beauty         3mo  0.0142    70.5       23.5   80.6%   97.0%    98.8%
+All_Beauty         6mo -0.0001 -10994.7    -1832.4   80.3%   97.0%    96.9%
+Software           1mo  0.0273    36.6       36.6   66.5%   93.9%    91.6%
+Software           3mo  0.0157    63.9       21.3   66.8%   94.9%    91.2%
+Software           6mo  0.0069   145.7       24.3   66.9%   94.9%    91.2%
+Video_Games        1mo  0.0337    29.7       29.7   63.5%   92.9%    89.2%
+Video_Games        3mo  0.0159    63.0       21.0   66.4%   94.2%    91.1%
+Video_Games        6mo  0.0061   165.3       27.5   66.4%   94.3%    90.8%
+Yelp               1mo  0.0306    32.7       32.7   69.5%   94.2%    95.8%
+Yelp               3mo  0.0122    82.2       27.4   69.9%   94.3%    96.3%
+Yelp               6mo  0.0027   365.6       60.9   69.9%   94.2%    94.2%
+
+### qualifying threshold: median rho at n >= 30, 50, 100
+population                n>=30            n>=50           n>=100
+All_Beauty       0.0409 (3,469)   0.0357 (1,899)     0.0330 (744)
+Software        0.0294 (10,584)   0.0273 (8,007)   0.0256 (4,952)
+Video_Games     0.0357 (19,026)  0.0337 (13,909)   0.0302 (7,987)
+Yelp            0.0335 (36,045)  0.0306 (29,387)  0.0241 (15,286)

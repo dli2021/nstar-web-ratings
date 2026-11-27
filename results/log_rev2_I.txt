@@ -1,0 +1,5 @@
+### I. future-activity thresholds, budget recalibrated at the same threshold (T = 2020)
+  threshold  5: items=42,658 L0=0.758 L3 (recalibrated)=0.926
+  threshold 10: items=25,683 L0=0.738 L3 (recalibrated)=0.932
+  threshold 50: items=4,868 L0=0.646 L3 (recalibrated)=0.939
+

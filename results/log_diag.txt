@@ -1,0 +1,51 @@
+### closed-form coverage prediction against observation, by decile
+  prospective 2020: Pearson r=0.987 MAE=0.052 slope=0.68 intercept=0.25 bottom decile predicted=0.309 observed=0.466
+  prospective 2019: Pearson r=0.982 MAE=0.077 slope=0.53 intercept=0.40 bottom decile predicted=0.340 observed=0.566
+  interleaved forward: Pearson r=0.952 MAE=0.004 top-decile naive=0.906 predicted=0.891 N* worst decile=0.946
+  interleaved reverse: Pearson r=0.962 MAE=0.005 top-decile naive=0.910 predicted=0.884 N* worst decile=0.946
+
+### Proposition 4: tolerance bound kappa = (z+/z-)^2 at alpha = 0.05
+  eps=0.01: kappa=1.192
+  eps=0.02: kappa=1.434
+  eps=0.03: kappa=1.766
+
+### variance-ratio spreads over 28 population-years (test years [2018, 2019, 2020, 2021])
+  uniform widening V/B:        3.81 to 18.37
+  drift-only V/(B + tau_n^2): 1.03 to 1.11
+  Spearman(spread, flagged-coverage gain of L3 over U_mean) = 0.80 (p=0.0000);  Spearman(q90 discount, same) = 0.69 (p=0.000)
+  Spearman(spread, gain in quintile calibration error) = 0.78 (p=0.0000);  Spearman(q90 discount, same) = 0.67 (p=0.000)
+  drift-only minus L3 quintile calibration error: -0.005 to +0.004
+
+### per-population quintile shape, 2020 (L3 lowest quintile; U_mean most-discounted quintile)
+  All_Beauty                 L3 min over quintiles=0.955  U_mean top quintile=0.926
+  Appliances                 L3 min over quintiles=0.911  U_mean top quintile=0.763
+  Health_and_Personal_Care   L3 min over quintiles=0.938  U_mean top quintile=0.708
+  Musical_Instruments        L3 min over quintiles=0.910  U_mean top quintile=0.791
+  Software                   L3 min over quintiles=0.910  U_mean top quintile=0.682
+  Video_Games                L3 min over quintiles=0.898  U_mean top quintile=0.689
+  Yelp                       L3 min over quintiles=0.918  U_mean top quintile=0.877
+  L3 lowest quintile coverage across populations >= 0.898; U_mean top quintile 0.682 to 0.926
+
+### rolling origin: pooled coverage / flagged coverage / interval score by test year
+  2018 (15,318 items): L0 0.751/0.643/3.036; L3 0.939/0.942/2.006; D3 0.939/0.941/2.010; Pmean 0.914/0.840/2.170; CFD 0.941/0.943/2.004; CFL 0.941/0.944/2.000
+  2019 (16,476 items): L0 0.772/0.663/2.803; L3 0.950/0.950/1.947; D3 0.950/0.950/1.952; Pmean 0.926/0.857/2.103; CFD 0.952/0.951/1.962; CFL 0.952/0.952/1.957
+  2020 (13,569 items): L0 0.709/0.576/3.524; L3 0.937/0.929/2.150; D3 0.937/0.929/2.151; Pmean 0.903/0.804/2.372; CFD 0.928/0.912/2.179; CFL 0.928/0.912/2.180
+  2021 (14,742 items): L0 0.730/0.600/3.626; L3 0.939/0.930/2.279; D3 0.938/0.928/2.283; Pmean 0.908/0.817/2.518; CFD 0.942/0.934/2.283; CFL 0.942/0.935/2.280
+
+### conformal transplant: CF_star (N* scale) against CF_n (n scale) and CF_D (drift-only scale)
+  2018: IS 2.163 -> 2.092 (difference 0.071); flagged coverage 0.867 -> 0.888; CF_D IS 2.004 flagged 0.943
+  2019: IS 2.196 -> 2.087 (difference 0.110); flagged coverage 0.891 -> 0.904; CF_D IS 1.962 flagged 0.951
+  2020: IS 2.411 -> 2.297 (difference 0.113); flagged coverage 0.860 -> 0.883; CF_D IS 2.179 flagged 0.912
+  2021: IS 2.543 -> 2.428 (difference 0.115); flagged coverage 0.874 -> 0.892; CF_D IS 2.283 flagged 0.934
+
+### test-year overlap: 9,029 of 13,569 2020 test items also in 2019 (66.5%)
+
+### uncertainty with the population as the unit (bootstrap over the seven populations)
+  2020: L3 coverage 95% CI (+0.930, +0.943); D3 coverage 95% CI (+0.930, +0.944); IS(U_mean) - IS(L3) 95% CI (+0.060, +0.441); IS(D3) - IS(L3) 95% CI (-0.003, +0.003)
+  2019: L3 coverage 95% CI (+0.945, +0.961); D3 coverage 95% CI (+0.945, +0.961); IS(U_mean) - IS(L3) 95% CI (+0.070, +0.400); IS(D3) - IS(L3) 95% CI (+0.002, +0.013)
+
+### the Proposition 4 rank correlations within each test year (7 populations)
+  2018: flagged-coverage gain 0.96 (p=0.000); quintile calibration gain 0.93 (p=0.003)
+  2019: flagged-coverage gain 0.50 (p=0.253); quintile calibration gain 0.86 (p=0.014)
+  2020: flagged-coverage gain 0.82 (p=0.023); quintile calibration gain 0.86 (p=0.014)
+  2021: flagged-coverage gain 0.89 (p=0.007); quintile calibration gain 0.79 (p=0.036)

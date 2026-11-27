@@ -1,0 +1,4 @@
+
+### S. drift-free interleaved test with the whole-window estimator (months against the whole window)
+  [forward] N* interval with whole-window rho and variance: coverage 0.960, top discount decile 0.971
+  [reverse] N* interval with whole-window rho and variance: coverage 0.958, top discount decile 0.968

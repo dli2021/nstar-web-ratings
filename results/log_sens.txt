@@ -1,0 +1,70 @@
+### A. item-level dependence (full history; untruncated item estimates)
+population                     q10     q25     q50     q75     q90  sp(logn)  sp(conc)  sp(age)  sp(mean)
+All_Beauty                  -0.135  -0.038  +0.036  +0.134  +0.266    -0.042    +0.116   -0.085    -0.014
+Health_and_Personal_Care    -0.135  -0.034  +0.044  +0.148  +0.280    -0.043    +0.111   -0.075    +0.027
+Appliances                  -0.176  -0.047  +0.027  +0.127  +0.279    -0.036    +0.048   -0.014    -0.013
+Musical_Instruments         -0.205  -0.060  +0.034  +0.148  +0.318    -0.034    +0.057   -0.018    +0.001
+Software                    -0.102  -0.022  +0.027  +0.096  +0.203    -0.022    +0.036   -0.009    -0.003
+Video_Games                 -0.125  -0.026  +0.034  +0.120  +0.250    -0.040    +0.009   +0.050    +0.024
+Yelp                        -0.198  -0.059  +0.031  +0.142  +0.295    -0.063    +0.080   -0.048    -0.034
+Digital_Music               -0.430  -0.136  +0.022  +0.239  +0.492    -0.001    -0.063   +0.099    +0.106
+
+median rho by era (items qualifying within the era)
+  All_Beauty                 2012-15: 0.0207 (183)  2016-19: 0.0261 (829)  2020-23: 0.0298 (682)
+  Health_and_Personal_Care   2012-15: 0.0384 (192)  2016-19: 0.0326 (609)  2020-23: 0.0358 (551)
+  Appliances                 2012-15: 0.0024 (890)  2016-19: 0.0113 (2,680)  2020-23: 0.0222 (3,743)
+  Musical_Instruments        2012-15: 0.0051 (1,879)  2016-19: 0.0129 (3,883)  2020-23: 0.0310 (4,056)
+  Software                   2012-15: 0.0154 (3,969)  2016-19: 0.0188 (3,267)  2020-23: 0.0190 (1,667)
+  Video_Games                2012-15: 0.0116 (3,511)  2016-19: 0.0153 (5,134)  2020-23: 0.0270 (5,240)
+  Yelp                       2012-15: 0.0143 (8,332)  2016-19: 0.0218 (15,244)  2020-23: 0.0133 (4,440)
+  Digital_Music              2012-15: nan (13)  2016-19: nan (18)  2020-23: nan (9)
+
+### B. L3 coverage under estimator variants, T = 2020-01-01 (all / flagged)
+All_Beauty                 base=0.967/0.976 v_corr=0.967/0.976 centred=0.958/0.953 rho_strat=0.967/0.976 tau_strat=0.967/0.988  rho by conc. quartile=[0.023, 0.047, 0.029, 0.033] tau by disc. quartile=[0.403, 0.278, 0.376, 0.479]
+Health_and_Personal_Care   base=0.975/0.951 v_corr=0.975/0.951 centred=0.967/0.918 rho_strat=0.975/0.951 tau_strat=0.979/1.000  rho by conc. quartile=[0.01, 0.045, 0.044, 0.05] tau by disc. quartile=[0.286, 0.35, 0.371, 0.498]
+Appliances                 base=0.926/0.922 v_corr=0.926/0.922 centred=0.911/0.903 rho_strat=0.926/0.922 tau_strat=0.931/0.933  rho by conc. quartile=[0.016, 0.01, 0.021, 0.014] tau by disc. quartile=[0.235, 0.29, 0.309, 0.301]
+Musical_Instruments        base=0.932/0.909 v_corr=0.932/0.909 centred=0.916/0.883 rho_strat=0.932/0.909 tau_strat=0.941/0.933  rho by conc. quartile=[0.014, 0.019, 0.021, 0.015] tau by disc. quartile=[0.149, 0.225, 0.267, 0.247]
+Software                   base=0.939/0.916 v_corr=0.939/0.916 centred=0.934/0.905 rho_strat=0.939/0.916 tau_strat=0.942/0.922  rho by conc. quartile=[0.017, 0.025, 0.025, 0.029] tau by disc. quartile=[0.302, 0.353, 0.327, 0.361]
+Video_Games                base=0.929/0.892 v_corr=0.928/0.892 centred=0.921/0.881 rho_strat=0.930/0.896 tau_strat=0.935/0.902  rho by conc. quartile=[0.026, 0.028, 0.023, 0.016] tau by disc. quartile=[0.401, 0.355, 0.381, 0.374]
+Yelp                       base=0.942/0.958 v_corr=0.942/0.958 centred=0.941/0.956 rho_strat=0.942/0.958 tau_strat=0.937/0.946  rho by conc. quartile=[0.011, 0.025, 0.034, 0.033] tau by disc. quartile=[0.329, 0.305, 0.297, 0.261]
+
+pooled over populations (all / flagged):
+  base       0.937 / 0.929  (13,569 items)
+  v_corr     0.937 / 0.929  (13,569 items)
+  centred    0.929 / 0.917  (13,569 items)
+  rho_strat  0.937 / 0.929  (13,569 items)
+  tau_strat  0.939 / 0.933  (13,569 items)
+
+### C. eligibility: items with >=20 past ratings and a trailing-12-month forecast at T
+population                 eligible no-recent evaluated  share | medians included vs excluded: n_P, discount, mean, age(mo), n_hat_F
+All_Beauty                     3299      1030       337  14.9% | n 62.00/34.50  disc 0.12/0.05  mean 4.33/4.16  age 24.00/38.00  nF_hat 36.00/7.00
+Health_and_Personal_Care       2435       886       241  15.6% | n 83.00/36.00  disc 0.17/0.06  mean 4.35/4.19  age 30.00/42.00  nF_hat 35.00/5.00
+Appliances                     7255      1028      1852  29.7% | n 98.00/41.00  disc 0.07/0.02  mean 4.49/4.45  age 29.00/59.00  nF_hat 44.00/8.00
+Musical_Instruments           14638      2450      2326  19.1% | n 118.00/39.00  disc 0.06/0.01  mean 4.44/4.40  age 41.00/76.00  nF_hat 40.00/6.00
+Software                      12546      4591      1385  17.4% | n 398.00/66.00  disc 0.28/0.06  mean 4.06/3.80  age 43.00/66.00  nF_hat 67.00/3.00
+Video_Games                   17904      4768      2491  19.0% | n 132.00/61.00  disc 0.17/0.05  mean 4.23/4.16  age 22.00/77.00  nF_hat 58.00/4.00
+Yelp                          53496      8383      4937  10.9% | n 229.00/44.00  disc 0.10/0.02  mean 4.08/3.73  age 73.00/99.00  nF_hat 49.00/7.00
+  total: eligible 111,573, no recent review 23,136, evaluated 13,569
+
+coverage (L0 / L3, all items) by the future-activity threshold used to define the evaluation set
+  All_Beauty                 thr  5: n=  952 L0=0.809 L3=0.937 | thr 10: n=  629 L0=0.828 L3=0.949 | thr 20: n=  337 L0=0.831 L3=0.967 | thr 50: n=  108 L0=0.824 L3=0.972
+  Health_and_Personal_Care   thr  5: n=  626 L0=0.778 L3=0.942 | thr 10: n=  405 L0=0.758 L3=0.953 | thr 20: n=  241 L0=0.734 L3=0.975 | thr 50: n=   84 L0=0.619 L3=0.964
+  Appliances                 thr  5: n= 3887 L0=0.771 L3=0.909 | thr 10: n= 2826 L0=0.765 L3=0.920 | thr 20: n= 1852 L0=0.754 L3=0.926 | thr 50: n=  853 L0=0.712 L3=0.933
+  Musical_Instruments        thr  5: n= 6404 L0=0.814 L3=0.910 | thr 10: n= 4122 L0=0.806 L3=0.923 | thr 20: n= 2326 L0=0.787 L3=0.932 | thr 50: n=  878 L0=0.736 L3=0.944
+  Software                   thr  5: n= 3167 L0=0.726 L3=0.909 | thr 10: n= 2184 L0=0.704 L3=0.927 | thr 20: n= 1385 L0=0.665 L3=0.939 | thr 50: n=  694 L0=0.576 L3=0.958
+  Video_Games                thr  5: n= 5405 L0=0.699 L3=0.912 | thr 10: n= 3710 L0=0.674 L3=0.926 | thr 20: n= 2491 L0=0.635 L3=0.929 | thr 50: n= 1307 L0=0.593 L3=0.946
+  Yelp                       thr  5: n=22217 L0=0.755 L3=0.896 | thr 10: n=11807 L0=0.728 L3=0.915 | thr 20: n= 4937 L0=0.695 L3=0.942 | thr 50: n=  944 L0=0.610 L3=0.976
+  pooled thr  5: items=42,658 L0=0.758 L3=0.904
+  pooled thr 10: items=25,683 L0=0.738 L3=0.921
+  pooled thr 20: items=13,569 L0=0.709 L3=0.937
+  pooled thr 50: items=4,868 L0=0.646 L3=0.952
+
+### D. predictive effective sample size at T = 2020-01-01 (L2 and L3 budgets)
+population                   med n  med N* med Npred(L2) med Npred(L3) med v/tau2(L2) med v/tau2(L3) share drift(L3)
+All_Beauty                      62      55           9.2           6.1           22.6           10.2            0.67
+Health_and_Personal_Care        83      69           9.5           6.3           21.3           10.3            0.69
+Appliances                      98      90          10.6           9.2           21.5           16.7            0.66
+Musical_Instruments            118     109          15.2          11.4           48.0           24.6            0.55
+Software                       398     260          12.4          10.4           20.8           16.2            0.76
+Video_Games                    132     100          10.6           8.1           18.7           12.2            0.75
+Yelp                           229     204          10.4          10.4           16.0           16.0            0.70

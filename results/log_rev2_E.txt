@@ -1,0 +1,5 @@
+### E. time-centroid gap between the interleaved halves
+Video_Games                median |centroid gap| (months) by discount decile: 2.5 2.2 1.9 1.7 1.5 1.3 1.1 1.0 0.9 0.8
+Software                   median |centroid gap| (months) by discount decile: 2.6 2.6 2.1 2.0 1.9 2.0 1.3 1.2 1.0 1.0
+Yelp                       median |centroid gap| (months) by discount decile: 1.8 1.8 1.8 1.8 1.7 1.6 1.4 1.3 1.1 0.9
+

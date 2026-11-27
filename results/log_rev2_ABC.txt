@@ -1,0 +1,18 @@
+### A/B/C. level-target evidence, recency-centred forecasts, budget by age (T = 2020)
+All_Beauty                 Npred=6.1 Nlevel(L3)=8.4 Nlevel(L2)=14.7 ceil=10.2 | median v/N*_P=0.0221 v/N*_F=0.0459 tau2=0.1492 | tau by age tercile [0.301, 0.345, 0.298] (median age [4, 10, 21] mo)
+                           all-history: cov=0.967 IS=2.147 MSE=0.1492 | trailing 12m: tau=0.367 cov=0.976 IS=2.178 MSE=0.1684 Nlevel=7.6 | trailing 24m: tau=0.383 cov=0.976 IS=2.067 MSE=0.1369 Nlevel=8.0
+Health_and_Personal_Care   Npred=6.3 Nlevel(L3)=8.3 Nlevel(L2)=14.8 ceil=10.3 | median v/N*_P=0.0159 v/N*_F=0.0425 tau2=0.1461 | tau by age tercile [0.372, 0.311, 0.298] (median age [5, 11, 26] mo)
+                           all-history: cov=0.975 IS=2.034 MSE=0.1584 | trailing 12m: tau=0.313 cov=0.963 IS=2.055 MSE=0.1931 Nlevel=9.5 | trailing 24m: tau=0.352 cov=0.975 IS=2.024 MSE=0.1490 Nlevel=9.0
+Appliances                 Npred=9.2 Nlevel(L3)=13.0 Nlevel(L2)=15.7 ceil=16.7 | median v/N*_P=0.0112 v/N*_F=0.0260 tau2=0.0754 | tau by age tercile [0.262, 0.252, 0.25] (median age [7, 16, 28] mo)
+                           all-history: cov=0.926 IS=2.390 MSE=0.1638 | trailing 12m: tau=0.235 cov=0.922 IS=2.307 MSE=0.1608 Nlevel=13.3 | trailing 24m: tau=0.250 cov=0.923 IS=2.327 MSE=0.1573 Nlevel=14.1
+Musical_Instruments        Npred=11.4 Nlevel(L3)=18.2 Nlevel(L2)=28.7 ceil=24.6 | median v/N*_P=0.0097 v/N*_F=0.0279 tau2=0.0475 | tau by age tercile [0.19, 0.2, 0.197] (median age [8, 20, 33] mo)
+                           all-history: cov=0.932 IS=1.822 MSE=0.1150 | trailing 12m: tau=0.200 cov=0.935 IS=1.794 MSE=0.1253 Nlevel=14.9 | trailing 24m: tau=0.205 cov=0.934 IS=1.751 MSE=0.1116 Nlevel=17.5
+Software                   Npred=10.4 Nlevel(L3)=14.1 Nlevel(L2)=17.5 ceil=16.2 | median v/N*_P=0.0058 v/N*_F=0.0258 tau2=0.1084 | tau by age tercile [0.24, 0.303, 0.353] (median age [7, 17, 33] mo)
+                           all-history: cov=0.939 IS=2.578 MSE=0.2008 | trailing 12m: tau=0.288 cov=0.944 IS=2.251 MSE=0.1829 Nlevel=13.9 | trailing 24m: tau=0.306 cov=0.952 IS=2.146 MSE=0.1645 Nlevel=14.7
+Video_Games                Npred=8.1 Nlevel(L3)=10.3 Nlevel(L2)=14.4 ceil=12.2 | median v/N*_P=0.0137 v/N*_F=0.0284 tau2=0.1345 | tau by age tercile [0.275, 0.309, 0.407] (median age [4, 12, 32] mo)
+                           all-history: cov=0.929 IS=2.467 MSE=0.2128 | trailing 12m: tau=0.286 cov=0.923 IS=2.299 MSE=0.1966 Nlevel=13.0 | trailing 24m: tau=0.319 cov=0.933 IS=2.267 MSE=0.1853 Nlevel=12.4
+Yelp                       Npred=10.4 Nlevel(L3)=14.4 Nlevel(L2)=14.4 ceil=16.0 | median v/N*_P=0.0063 v/N*_F=0.0296 tau2=0.0867 | tau by age tercile [0.276, 0.284, 0.284] (median age [11, 29, 44] mo)
+                           all-history: cov=0.942 IS=1.941 MSE=0.1529 | trailing 12m: tau=0.248 cov=0.939 IS=1.954 MSE=0.1560 Nlevel=14.0 | trailing 24m: tau=0.260 cov=0.943 IS=1.846 MSE=0.1400 Nlevel=15.9
+pooled (item-weighted): cov_L3=0.937 is_L3=2.150 mse_all=0.164 R12_cov=0.935 R12_is=2.076 R12_mse=0.163 R24_cov=0.939 R24_is=2.012 R24_mse=0.148
+median Nlevel(L3) range 8.3 to 18.2; (L2) 14.4 to 28.7; Npred 6.1 to 11.4; ceiling 10.2 to 24.6
+

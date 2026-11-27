@@ -1,0 +1,38 @@
+### J. conformalized quantile regression (gradient boosting), trained on calibration splits only
+  features dropped: none
+  2018 All_Beauty                 CQR cov=0.889 flagged=0.909 IS=2.324 width=1.401 | L3 cov=0.894 IS=2.770
+  2018 Health_and_Personal_Care   CQR cov=0.908 flagged=0.904 IS=2.475 width=1.416 | L3 cov=0.913 IS=2.739
+  2018 Appliances                 CQR cov=0.942 flagged=0.956 IS=1.859 width=1.214 | L3 cov=0.933 IS=2.004
+  2018 Musical_Instruments        CQR cov=0.947 flagged=0.956 IS=1.496 width=1.110 | L3 cov=0.936 IS=1.742
+  2018 Software                   CQR cov=0.943 flagged=0.948 IS=1.882 width=1.291 | L3 cov=0.931 IS=2.225
+  2018 Video_Games                CQR cov=0.946 flagged=0.952 IS=1.849 width=1.391 | L3 cov=0.927 IS=2.326
+  2018 Yelp                       CQR cov=0.944 flagged=0.952 IS=1.700 width=1.303 | L3 cov=0.947 IS=1.910
+  2018 POOLED CQR cov=0.943 flagged=0.951 IS=1.745 width=1.287 IS clipped to [1,5]=1.735 worst decile=0.931 | L3 cov=0.939 IS=2.006
+
+  2019 All_Beauty                 CQR cov=0.957 flagged=0.922 IS=1.841 width=1.550 | L3 cov=0.965 IS=2.172
+  2019 Health_and_Personal_Care   CQR cov=0.951 flagged=0.957 IS=2.034 width=1.582 | L3 cov=0.967 IS=2.299
+  2019 Appliances                 CQR cov=0.954 flagged=0.945 IS=1.614 width=1.208 | L3 cov=0.952 IS=1.927
+  2019 Musical_Instruments        CQR cov=0.964 flagged=0.968 IS=1.376 width=1.135 | L3 cov=0.959 IS=1.608
+  2019 Software                   CQR cov=0.967 flagged=0.963 IS=1.647 width=1.381 | L3 cov=0.956 IS=2.065
+  2019 Video_Games                CQR cov=0.964 flagged=0.939 IS=1.705 width=1.427 | L3 cov=0.963 IS=2.115
+  2019 Yelp                       CQR cov=0.940 flagged=0.942 IS=1.683 width=1.315 | L3 cov=0.943 IS=1.957
+  2019 POOLED CQR cov=0.950 flagged=0.947 IS=1.643 width=1.310 IS clipped to [1,5]=1.635 worst decile=0.939 | L3 cov=0.950 IS=1.947
+
+  2020 All_Beauty                 CQR cov=0.979 flagged=0.988 IS=1.854 width=1.605 | L3 cov=0.967 IS=2.147
+  2020 Health_and_Personal_Care   CQR cov=0.963 flagged=0.951 IS=1.873 width=1.687 | L3 cov=0.975 IS=2.034
+  2020 Appliances                 CQR cov=0.941 flagged=0.957 IS=1.886 width=1.238 | L3 cov=0.926 IS=2.390
+  2020 Musical_Instruments        CQR cov=0.936 flagged=0.943 IS=1.519 width=1.111 | L3 cov=0.932 IS=1.822
+  2020 Software                   CQR cov=0.915 flagged=0.896 IS=2.231 width=1.304 | L3 cov=0.939 IS=2.578
+  2020 Video_Games                CQR cov=0.928 flagged=0.894 IS=1.926 width=1.357 | L3 cov=0.929 IS=2.467
+  2020 Yelp                       CQR cov=0.924 flagged=0.930 IS=1.705 width=1.246 | L3 cov=0.942 IS=1.941
+  2020 POOLED CQR cov=0.930 flagged=0.928 IS=1.798 width=1.265 IS clipped to [1,5]=1.792 worst decile=0.913 | L3 cov=0.937 IS=2.150
+
+  2021 All_Beauty                 CQR cov=0.908 flagged=0.915 IS=2.592 width=1.508 | L3 cov=0.917 IS=3.037
+  2021 Health_and_Personal_Care   CQR cov=0.962 flagged=0.985 IS=1.932 width=1.604 | L3 cov=0.958 IS=2.184
+  2021 Appliances                 CQR cov=0.956 flagged=0.958 IS=1.756 width=1.389 | L3 cov=0.949 IS=2.116
+  2021 Musical_Instruments        CQR cov=0.945 flagged=0.958 IS=1.627 width=1.192 | L3 cov=0.927 IS=2.018
+  2021 Software                   CQR cov=0.938 flagged=0.908 IS=2.141 width=1.516 | L3 cov=0.932 IS=2.884
+  2021 Video_Games                CQR cov=0.963 flagged=0.957 IS=1.935 width=1.583 | L3 cov=0.944 IS=2.432
+  2021 Yelp                       CQR cov=0.952 flagged=0.955 IS=1.822 width=1.468 | L3 cov=0.939 IS=2.240
+  2021 POOLED CQR cov=0.952 flagged=0.953 IS=1.840 width=1.435 IS clipped to [1,5]=1.829 worst decile=0.936 | L3 cov=0.939 IS=2.279
+

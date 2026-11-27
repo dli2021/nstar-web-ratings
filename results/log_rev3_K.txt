@@ -1,0 +1,15 @@
+### K. drift-free interleaved test
+[forward] 45,160 items
+  naive           cover=0.941 flag=0.925 worst=0.906 calib=0.0107 IS=1.7983 IS-IS(N*)=+0.0114 (+0.0083,+0.0145)
+  N*              cover=0.951 flag=0.952 worst=0.946 calib=0.0027 IS=1.7869 IS-IS(N*)=+0.0000 (+0.0000,+0.0000)
+  additive        cover=0.955 flag=0.954 worst=0.949 calib=0.0049 IS=1.7990 IS-IS(N*)=+0.0121 (+0.0102,+0.0140)
+  uniform         cover=0.948 flag=0.933 worst=0.917 calib=0.0074 IS=1.7937 IS-IS(N*)=+0.0068 (+0.0045,+0.0092)
+  cluster-robust  cover=0.927 flag=0.926 worst=0.919 calib=0.0226 IS=2.0198 IS-IS(N*)=+0.2329 (+0.2166,+0.2495)
+  closed form: mean |error| 0.0045; largest |error| 0.0157 (decile 9: predicted 0.891, observed 0.906)
+[reverse] 62,765 items
+  naive           cover=0.942 flag=0.927 worst=0.910 calib=0.0079 IS=1.6759 IS-IS(N*)=+0.0064 (+0.0041,+0.0086)
+  N*              cover=0.952 flag=0.953 worst=0.946 calib=0.0032 IS=1.6695 IS-IS(N*)=+0.0000 (+0.0000,+0.0000)
+  additive        cover=0.964 flag=0.971 worst=0.956 calib=0.0141 IS=1.6971 IS-IS(N*)=+0.0276 (+0.0250,+0.0302)
+  uniform         cover=0.949 flag=0.935 worst=0.924 calib=0.0047 IS=1.6741 IS-IS(N*)=+0.0046 (+0.0028,+0.0063)
+  cluster-robust  cover=0.932 flag=0.927 worst=0.923 calib=0.0179 IS=1.8489 IS-IS(N*)=+0.1795 (+0.1671,+0.1915)
+  closed form: mean |error| 0.0054; largest |error| 0.0258 (decile 9: predicted 0.884, observed 0.910)

@@ -1,0 +1,49 @@
+
+### L. half-year alerts per item-year: n, N*, N* with AR(1) month effects, uniform widening and additive terms
+  (items with at least 10 ratings and 2 active months in each half; rho, r and additive terms from the other period)
+  All_Beauty                 rho 0.0320  AR(1) r fitted to lags 1-3: 0.22; observed correlation at lags 1-4: [0.241, -0.019, 0.034, -0.025]
+  Health_and_Personal_Care   rho 0.0392  AR(1) r fitted to lags 1-3: 0.02; observed correlation at lags 1-4: [0.027, -0.066, 0.043, -0.121]
+  Appliances                 rho 0.0152  AR(1) r fitted to lags 1-3: 0.59; observed correlation at lags 1-4: [0.446, 0.404, 0.278, 0.217]
+  Musical_Instruments        rho 0.0160  AR(1) r fitted to lags 1-3: 0.40; observed correlation at lags 1-4: [0.355, 0.146, 0.176, 0.12]
+  Software                   rho 0.0233  AR(1) r fitted to lags 1-3: 0.50; observed correlation at lags 1-4: [0.41, 0.288, 0.189, 0.281]
+  Video_Games                rho 0.0229  AR(1) r fitted to lags 1-3: 0.66; observed correlation at lags 1-4: [0.517, 0.442, 0.403, 0.27]
+  Yelp                       rho 0.0229  AR(1) r fitted to lags 1-3: 0.60; observed correlation at lags 1-4: [0.624, 0.322, 0.223, 0.117]
+[forward] 34,165 item-years, 20,896 items
+  naive        alert rate all 0.103, top decile 0.264, deciles 0.051 to 0.264; top-decile power at +0.25 stars 0.566, at +0.5 0.815; IS 2.3040
+  uniform      alert rate all 0.087, top decile 0.238, deciles 0.039 to 0.238; top-decile power at +0.25 stars 0.537, at +0.5 0.794; IS 2.2463
+  N*           alert rate all 0.081, top decile 0.164, deciles 0.046 to 0.164; top-decile power at +0.25 stars 0.439, at +0.5 0.749; IS 2.1950
+  N* AR(1)     alert rate all 0.067, top decile 0.115, deciles 0.041 to 0.115; top-decile power at +0.25 stars 0.357, at +0.5 0.687; IS 2.1531
+  additive     alert rate all 0.054, top decile 0.093, deciles 0.035 to 0.093; top-decile power at +0.25 stars 0.241, at +0.5 0.597; IS 2.1846
+  N*+additive  alert rate all 0.051, top decile 0.085, deciles 0.035 to 0.085; top-decile power at +0.25 stars 0.234, at +0.5 0.594; IS 2.1605
+  IS N* minus uniform: -0.0513 (500 item-cluster bootstrap resamples: -0.0567 to -0.0460)
+  IS N* AR(1) minus N*: -0.0419 (500 item-cluster bootstrap resamples: -0.0464 to -0.0372)
+  IS N* AR(1) minus N*+additive: -0.0075 (500 item-cluster bootstrap resamples: -0.0122 to -0.0028)
+  IS N*+additive minus additive: -0.0241 (500 item-cluster bootstrap resamples: -0.0262 to -0.0222)
+  matched size: every interval rescaled to a 5% overall alert rate
+    naive        scale 1.22: alert-rate range over deciles 0.014 to 0.181 (top 0.181); power overall at +0.1 stars 0.073, at +0.25 0.151; top-decile power at +0.25 0.458
+    N*           scale 1.12: alert-rate range over deciles 0.023 to 0.120 (top 0.120); power overall at +0.1 stars 0.074, at +0.25 0.157; top-decile power at +0.25 0.373
+    N* AR(1)     scale 1.07: alert-rate range over deciles 0.027 to 0.099 (top 0.099); power overall at +0.1 stars 0.073, at +0.25 0.156; top-decile power at +0.25 0.316
+    N*+additive  scale 1.00: alert-rate range over deciles 0.034 to 0.084 (top 0.084); power overall at +0.1 stars 0.068, at +0.25 0.126; top-decile power at +0.25 0.231
+  All_Beauty                 rho 0.0298  AR(1) r fitted to lags 1-3: 0.13; observed correlation at lags 1-4: [0.148, -0.016, -0.133, 0.058]
+  Health_and_Personal_Care   rho 0.0358  AR(1) r fitted to lags 1-3: 0.11; observed correlation at lags 1-4: [0.155, -0.184, -0.06, -0.129]
+  Appliances                 rho 0.0222  AR(1) r fitted to lags 1-3: 0.43; observed correlation at lags 1-4: [0.354, 0.244, 0.139, 0.142]
+  Musical_Instruments        rho 0.0310  AR(1) r fitted to lags 1-3: 0.19; observed correlation at lags 1-4: [0.146, 0.112, 0.18, 0.09]
+  Software                   rho 0.0190  AR(1) r fitted to lags 1-3: 0.36; observed correlation at lags 1-4: [0.341, 0.155, 0.062, -0.02]
+  Video_Games                rho 0.0270  AR(1) r fitted to lags 1-3: 0.44; observed correlation at lags 1-4: [0.365, 0.234, 0.155, 0.132]
+  Yelp                       rho 0.0133  AR(1) r fitted to lags 1-3: 0.93; observed correlation at lags 1-4: [1.3, 0.83, 0.689, 0.562]
+[reverse] 58,753 item-years, 28,633 items
+  naive        alert rate all 0.086, top decile 0.188, deciles 0.060 to 0.188; top-decile power at +0.25 stars 0.544, at +0.5 0.829; IS 1.9932
+  uniform      alert rate all 0.073, top decile 0.164, deciles 0.051 to 0.164; top-decile power at +0.25 stars 0.509, at +0.5 0.809; IS 1.9616
+  N*           alert rate all 0.067, top decile 0.096, deciles 0.055 to 0.096; top-decile power at +0.25 stars 0.409, at +0.5 0.757; IS 1.9336
+  N* AR(1)     alert rate all 0.062, top decile 0.072, deciles 0.055 to 0.072; top-decile power at +0.25 stars 0.345, at +0.5 0.719; IS 1.9262
+  additive     alert rate all 0.032, top decile 0.031, deciles 0.024 to 0.039; top-decile power at +0.25 stars 0.083, at +0.5 0.406; IS 2.0075
+  N*+additive  alert rate all 0.031, top decile 0.028, deciles 0.024 to 0.039; top-decile power at +0.25 stars 0.087, at +0.5 0.442; IS 1.9875
+  IS N* minus uniform: -0.0280 (500 item-cluster bootstrap resamples: -0.0317 to -0.0249)
+  IS N* AR(1) minus N*: -0.0074 (500 item-cluster bootstrap resamples: -0.0092 to -0.0059)
+  IS N* AR(1) minus N*+additive: -0.0613 (500 item-cluster bootstrap resamples: -0.0682 to -0.0542)
+  IS N*+additive minus additive: -0.0200 (500 item-cluster bootstrap resamples: -0.0209 to -0.0192)
+  matched size: every interval rescaled to a 5% overall alert rate
+    naive        scale 1.15: alert-rate range over deciles 0.028 to 0.137 (top 0.137); power overall at +0.1 stars 0.075, at +0.25 0.163; top-decile power at +0.25 0.470
+    N*           scale 1.07: alert-rate range over deciles 0.040 to 0.079 (top 0.079); power overall at +0.1 stars 0.072, at +0.25 0.164; top-decile power at +0.25 0.368
+    N* AR(1)     scale 1.05: alert-rate range over deciles 0.044 to 0.061 (top 0.061); power overall at +0.1 stars 0.072, at +0.25 0.162; top-decile power at +0.25 0.315
+    N*+additive  scale 0.90: alert-rate range over deciles 0.039 to 0.060 (top 0.041); power overall at +0.1 stars 0.064, at +0.25 0.119; top-decile power at +0.25 0.134

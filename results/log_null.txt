@@ -1,0 +1,8 @@
+Digital_Music              items=    74 observed median=+0.0218  null median -0.00280 +- 0.02258 (max +0.06683); gap=1 null SDs; p=0.1393
+Health_and_Personal_Care   items= 1,409 observed median=+0.0441  null median -0.00298 +- 0.00232 (max +0.00328); gap=20 null SDs; p=0.0050
+Appliances                 items= 6,852 observed median=+0.0269  null median -0.00157 +- 0.00080 (max +0.00029); gap=36 null SDs; p=0.0050
+Musical_Instruments        items=10,053 observed median=+0.0340  null median -0.00104 +- 0.00091 (max +0.00202); gap=38 null SDs; p=0.0050
+Software                   items= 8,007 observed median=+0.0273  null median -0.00128 +- 0.00040 (max -0.00038); gap=71 null SDs; p=0.0050
+All_Beauty                 items= 1,899 observed median=+0.0357  null median -0.00377 +- 0.00247 (max +0.00571); gap=16 null SDs; p=0.0050
+Video_Games                items=13,909 observed median=+0.0337  null median -0.00180 +- 0.00055 (max -0.00039); gap=65 null SDs; p=0.0050
+Yelp                       items=29,387 observed median=+0.0306  null median -0.00006 +- 0.00068 (max +0.00182); gap=45 null SDs; p=0.0050

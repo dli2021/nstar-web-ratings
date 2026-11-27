@@ -1,0 +1,10 @@
+
+### Y. median within-year rho before and after removing each population's month means (whole window)
+  All_Beauty                 raw 0.0357  after removing population-month means 0.0371  (items 1,899)
+  Digital_Music              raw 0.0218  after removing population-month means 0.0271  (items 74)
+  Health_and_Personal_Care   raw 0.0441  after removing population-month means 0.0448  (items 1,409)
+  Appliances                 raw 0.0269  after removing population-month means 0.0263  (items 6,852)
+  Musical_Instruments        raw 0.0340  after removing population-month means 0.0326  (items 10,053)
+  Software                   raw 0.0273  after removing population-month means 0.0281  (items 8,007)
+  Video_Games                raw 0.0337  after removing population-month means 0.0329  (items 13,909)
+  Yelp                       raw 0.0306  after removing population-month means 0.0309  (items 29,387)

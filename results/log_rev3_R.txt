@@ -1,0 +1,8 @@
+
+### R. drift budget calibrated within quintiles of past volume, and N*_lev by quintile (T = 2020)
+  volume quintile 0: median n 24-46; budget 0.21-0.32 stars; median N*_lev 9.1-15.1; L3 coverage 0.857-0.943
+  volume quintile 1: median n 41-133; budget 0.22-0.44 stars; median N*_lev 6.8-17.9; L3 coverage 0.932-1.000
+  volume quintile 2: median n 62-352; budget 0.27-0.44 stars; median N*_lev 6.6-14.6; L3 coverage 0.930-1.000
+  volume quintile 3: median n 117-838; budget 0.23-0.48 stars; median N*_lev 6.4-19.1; L3 coverage 0.938-1.000
+  volume quintile 4: median n 324-3785; budget 0.23-0.52 stars; median N*_lev 5.8-21.0; L3 coverage 0.886-1.000
+  pooled coverage with quintile budgets: 0.937
